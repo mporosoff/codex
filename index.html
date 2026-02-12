@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grocery Basher Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="hud">
+        <h1>🛒 Grocery Basher — Prototype</h1>
+        <div class="stats">
+          <div><span>Score</span><strong id="score">0</strong></div>
+          <div><span>Combo</span><strong id="combo">x1.0</strong></div>
+          <div><span>Time</span><strong id="time">60</strong></div>
+        </div>
+        <div class="rage-wrap">
+          <label for="rageBar">Rage</label>
+          <progress id="rageBar" max="100" value="0"></progress>
+          <span id="rageText">0%</span>
+        </div>
+        <p class="help">
+          Move: <kbd>WASD</kbd>/<kbd>Arrows</kbd> • Brake/Drift: <kbd>Space</kbd> • Boost: <kbd>Shift</kbd>
+        </p>
+      </section>
+      <canvas id="game" width="1200" height="760" aria-label="Grocery Basher game canvas"></canvas>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
